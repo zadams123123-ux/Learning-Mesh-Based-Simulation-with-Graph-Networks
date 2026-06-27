@@ -1,0 +1,37 @@
+# Local Python environments and package caches
+.venv/
+venv/
+env/
+_conda_pkgs/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets, checkpoints, TensorBoard events, and generated rollouts
+data/
+outputs/
+*.tfrecord
+*.ckpt*
+checkpoint
+events.out.tfevents.*
+*.pkl
+
+# Generated animations and local logs
+*.gif
+*.mp4
+*.html
+*.log
+
+# The paper is kept locally but is not part of this code repository
+*.pdf
+
